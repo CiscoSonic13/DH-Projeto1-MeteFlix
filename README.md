@@ -38,10 +38,10 @@ Teste de acessibilidade
 
 Publiquei a página no GitHub Pages e analisei no Monitor de Acessibilidade. Esqueci me de guardar o relatório de antes das correções, por isso só tenho o relatório do produto final, feito depois de corrigir os erros que o Monitor indicou. O relatório de depois está incluído na entrega.
 
-Resultado depois da correção, colocar aqui.
+Resultado depois da correção, (adicionado ao repositorio:eval.csv).
 
 Links
 
-Repositório GitHub, colocar aqui o link.
+Repositório GitHub, https://github.com/CiscoSonic13/DH-Projeto1-MeteFlix
 
-Página publicada, https://ciscosonic13.github.io/DH-Projeto1-MeteFlix/#inicio
+Página publicada, https://ciscosonic13.github.io/DH-Projeto1-MeteFlix/
