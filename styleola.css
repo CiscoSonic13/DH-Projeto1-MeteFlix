@@ -1,0 +1,538 @@
+/* 1. variáveis css e reset base */
+/* variáveis css */
+:root {
+    --cor-fundo: #111111;
+    --cor-superficie: #1c1c1c;
+    --cor-destaque: #e50914;
+    --cor-destaque-hover: #ff1f2c;
+
+    --cor-destaque-texto: #ff4d57;
+
+    --cor-overlay: rgba(0, 0, 0, 0.85);
+
+    --cor-texto: #f5f5f5;
+    --cor-texto-secundario: #c2c2c2;
+    --cor-borda: #333333;
+    --espaco: 1rem;
+    --raio-borda: 8px;
+}
+
+/* reset box sizing */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* mobile first base 320px */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--cor-texto);
+    text-decoration: none;
+}
+
+/* is foco visível */
+:is(a, input, label):focus-visible {
+    outline: 3px solid var(--cor-destaque);
+    outline-offset: 2px;
+}
+
+/* foco checkbox escondido */
+.menu-toggle-checkbox:focus-visible + .menu-toggle-label,
+.toggle-input:focus-visible + .toggle-label .toggle-switch {
+    outline: 3px solid var(--cor-destaque-texto);
+    outline-offset: 2px;
+}
+
+/* sr only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* skip link */
+.skip-link {
+    position: absolute;
+    top: -4rem;
+    left: var(--espaco);
+    z-index: 300;
+    padding: 0.75rem 1rem;
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: var(--raio-borda);
+
+    &:focus {
+        top: var(--espaco);
+    }
+}
+
+/* 2. cabeçalho e menu ocultável */
+.site-header {
+    background-color: #000000;
+    border-bottom: 1px solid var(--cor-borda);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem var(--espaco);
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-logo {
+    color: var(--cor-destaque);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+}
+
+.brand-slogan {
+    font-size: 0.7rem;
+    color: var(--cor-texto-secundario);
+}
+
+/* checkbox hack menu */
+.menu-toggle-checkbox {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.menu-toggle-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 0.75rem;
+    cursor: pointer;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+}
+
+/* ícone hambúrguer */
+.hamburger-icon {
+    position: relative;
+    width: 22px;
+    height: 2px;
+    background-color: var(--cor-texto);
+}
+
+.hamburger-icon::before,
+.hamburger-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 22px;
+    height: 2px;
+    background-color: var(--cor-texto);
+    transition: transform 0.2s ease;
+}
+
+.hamburger-icon::before { top: -6px; }
+.hamburger-icon::after { top: 6px; }
+
+/* menu escondido mobile first */
+.main-nav {
+    display: none;
+    width: 100%;
+    padding-top: var(--espaco);
+}
+
+/* checked menu aberto */
+.menu-toggle-checkbox:checked ~ .main-nav {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.nav-list a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+
+    /* nesting hover */
+    &:hover {
+        background-color: var(--cor-superficie);
+        color: var(--cor-destaque-texto);
+    }
+}
+
+/* 3. landing page */
+/* hero mobile first */
+.hero {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco);
+    padding: var(--espaco);
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 2rem;
+    margin: 0;
+    color: var(--cor-destaque);
+}
+
+.hero-slogan {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0.25rem 0 0.75rem;
+}
+
+.hero-desc {
+    color: var(--cor-texto-secundario);
+    margin: 0 0 1.25rem;
+}
+
+/* botão cta */
+.btn-cta {
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    font-weight: 700;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--raio-borda);
+    transition: background-color 0.2s;
+
+    /* nesting hover */
+    &:hover {
+        background-color: var(--cor-destaque-hover);
+    }
+}
+
+.hero-media img {
+    border-radius: var(--raio-borda);
+    width: 100%;
+    object-fit: cover;
+}
+
+/* 4. mosaico de vídeos */
+.catalog-section {
+    padding: var(--espaco);
+    max-width: 1280px;
+    margin: 0 auto;
+
+    /* container type */
+    container-type: inline-size;
+    scroll-margin-top: 70px;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    margin: 0 0 var(--espaco);
+    border-left: 4px solid var(--cor-destaque);
+    padding-left: 0.6rem;
+}
+
+/* css grid mosaico 1 coluna */
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--espaco);
+}
+
+/* container query 2 colunas */
+@container (min-width: 500px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* container query 4 colunas */
+@container (min-width: 850px) {
+    .video-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.video-card {
+    background-color: var(--cor-superficie);
+    border-radius: var(--raio-borda);
+    overflow: hidden;
+    border: 1px solid var(--cor-borda);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+
+    /* has e nesting hover */
+    &:hover,
+    &:has(a:focus-visible) {
+        transform: translateY(-4px);
+        border-color: var(--cor-destaque);
+    }
+}
+
+.card-info {
+    padding: 0.75rem;
+}
+
+.card-title {
+    font-size: 1rem;
+    margin: 0 0 0.25rem;
+}
+
+.card-year {
+    font-size: 0.85rem;
+    color: var(--cor-texto-secundario);
+    margin: 0;
+}
+
+/* 5. detalhe do vídeo = pop-up */
+/* pop up escondido position fixed */
+.detail-view {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    padding: var(--espaco);
+    background-color: var(--cor-overlay);
+    overflow-y: auto;
+}
+
+/* target pop up aberto */
+.detail-view:target {
+    display: grid;
+    place-items: center;
+}
+
+/* has bloqueia scroll */
+body:has(.detail-view:target) {
+    overflow: hidden;
+}
+
+/* cartão do pop up */
+.detail-card {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-destaque);
+    border-radius: var(--raio-borda);
+    padding: 1.5rem;
+}
+
+.detail-meta {
+    color: var(--cor-texto-secundario);
+    font-size: 0.9rem;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+/* estrelas css */
+.stars {
+
+    /* calc percentagem */
+    --percentagem: calc(var(--nota) / 5 * 100%);
+    font-size: 1.4rem;
+    line-height: 1;
+    display: inline-block;
+    position: relative;
+}
+
+/* estrelas linear gradient */
+.stars::before {
+    content: "★★★★★";
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #ffb400 var(--percentagem), #555555 var(--percentagem));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--cor-destaque-texto);
+    font-weight: 600;
+}
+
+/* 6. página de configurações */
+.settings-section {
+    padding: var(--espaco);
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    scroll-margin-top: 70px;
+}
+
+.settings-note {
+    color: var(--cor-texto-secundario);
+    font-size: 0.9rem;
+    margin-top: -0.5rem;
+}
+
+/* fieldset */
+.settings-group {
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    padding: 1rem;
+    background-color: var(--cor-superficie);
+}
+
+.settings-group legend {
+    font-weight: 700;
+    padding: 0 0.5rem;
+    color: var(--cor-destaque-texto);
+}
+
+/* toggle configurações */
+.toggle-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--cor-borda);
+    gap: 1rem;
+
+    &:last-child {
+        border-bottom: none;
+    }
+}
+
+/* toggle label */
+.toggle-label {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+}
+
+/* toggle checkbox escondido */
+.toggle-input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+/* toggle off */
+.toggle-switch {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 48px;
+    height: 26px;
+    background-color: #767676;
+    border-radius: 999px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* toggle bolinha */
+.toggle-switch::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+/* toggle on checked */
+.toggle-input:checked + .toggle-label .toggle-switch {
+    background-color: var(--cor-destaque);
+}
+
+.toggle-input:checked + .toggle-label .toggle-switch::after {
+    transform: translateX(22px);
+}
+
+/* 7. rodapé */
+.site-footer {
+    text-align: center;
+    padding: 1.5rem var(--espaco);
+    border-top: 1px solid var(--cor-borda);
+    color: var(--cor-texto-secundario);
+    font-size: 0.85rem;
+}
+
+.back-to-top {
+    color: var(--cor-destaque-texto);
+}
+
+/* 8. media queries */
+/* media query min width 768 desktop */
+@media (min-width: 768px) {
+
+    .menu-toggle-label,
+    .menu-toggle-checkbox {
+        display: none;
+    }
+
+    .main-nav {
+        display: block;
+        width: auto;
+        padding-top: 0;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 2rem var(--espaco);
+    }
+
+    .hero-content,
+    .hero-media {
+        flex: 1;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+}

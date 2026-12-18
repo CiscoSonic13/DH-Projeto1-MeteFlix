@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <!-- mobile first viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MeteFlix - protótipo de aplicação de streaming (Design Hipermédia, Projeto I)">
+    <title>MeteFlix - Meteflix and Chill</title>
+    <link rel="stylesheet" href="styleola.css">
+</head>
+<body id="topo">
+
+    <!-- link para saltar ao conteúdo -->
+    <a href="#conteudo" class="skip-link">Saltar para o conteúdo principal</a>
+
+    <!-- cabeçalho e menu -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#inicio" class="brand">
+                <span class="brand-logo">MeteFlix</span>
+                <span class="brand-slogan">Meteflix and Chill</span>
+            </a>
+
+            <!-- checkbox hack menu -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+            <!-- label botão hambúrguer -->
+            <label for="menu-toggle" class="menu-toggle-label">
+                <span class="hamburger-icon" aria-hidden="true"></span>
+                <span class="menu-toggle-text">Menu</span>
+            </label>
+
+            <!-- menu categorias -->
+            <nav class="main-nav" aria-label="Navegação principal por categorias">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#series">Séries</a></li>
+                    <li><a href="#filmes">Filmes</a></li>
+                    <li><a href="#curtas">Curtas</a></li>
+                    <li><a href="#originais">Originais</a></li>
+                    <li><a href="#documentarios">Documentários</a></li>
+                    <li><a href="#configuracoes">Configurações</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- conteúdo principal -->
+    <main id="conteudo">
+        <!-- landing page -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>MeteFlix</h1>
+                <p class="hero-slogan">Meteflix and Chill</p>
+                <p class="hero-desc">
+                    Explora séries, filmes, curtas, originais e documentários sem sair do sofá.
+                    Conteúdo pronto para maratona em qualquer ecrã.
+                </p>
+                <!-- cta -->
+                <a href="#series" class="btn-cta">Explorar Catálogo</a>
+            </div>
+            <div class="hero-media">
+                <!-- imagem destaque com alt -->
+                <img src="https://placehold.co/1200x600/141414/e50914?text=MeteFlix+Em+Destaque"
+                     alt="Destaque MeteFlix: noite de cinema em casa com iluminação vermelha e escura">
+            </div>
+        </section>
+
+        <!-- mosaico de séries -->
+        <section id="series" class="catalog-section">
+            <h2 class="section-title">Séries</h2>
+            <div class="video-grid">
+                <!-- cartão de vídeo -->
+                <article class="video-card">
+                    <a href="#detalhe-serie-1" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/ffffff?text=Horizonte+Zero"
+                             alt="Capa da série Horizonte Zero">
+                        <div class="card-info">
+                            <h3 class="card-title">Horizonte Zero</h3>
+                            <p class="card-year">2025</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="video-card">
+                    <a href="#detalhe-serie-2" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/ffffff?text=Codigo+Vermelho"
+                             alt="Capa da série Código Vermelho">
+                        <div class="card-info">
+                            <h3 class="card-title">Código Vermelho</h3>
+                            <p class="card-year">2026</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- mosaico de filmes -->
+        <section id="filmes" class="catalog-section">
+            <h2 class="section-title">Filmes</h2>
+            <div class="video-grid">
+                <article class="video-card">
+                    <a href="#detalhe-filme-1" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/ffffff?text=A+Ultima+Onda"
+                             alt="Capa do filme A Última Onda">
+                        <div class="card-info">
+                            <h3 class="card-title">A Última Onda</h3>
+                            <p class="card-year">2024</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="video-card">
+                    <a href="#detalhe-filme-2" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/ffffff?text=Noite+no+Funchal"
+                             alt="Capa do filme Noite no Funchal">
+                        <div class="card-info">
+                            <h3 class="card-title">Noite no Funchal</h3>
+                            <p class="card-year">2026</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- mosaico de curtas -->
+        <section id="curtas" class="catalog-section">
+            <h2 class="section-title">Curtas</h2>
+            <div class="video-grid">
+                <article class="video-card">
+                    <a href="#detalhe-curta-1" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/ffffff?text=Silencio+Breve"
+                             alt="Capa da curta-metragem Silêncio Breve">
+                        <div class="card-info">
+                            <h3 class="card-title">Silêncio Breve</h3>
+                            <p class="card-year">2023</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- mosaico de originais -->
+        <section id="originais" class="catalog-section">
+            <h2 class="section-title">Originais</h2>
+            <div class="video-grid">
+                <article class="video-card">
+                    <a href="#detalhe-original-1" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/e50914?text=Original+MeteFlix"
+                             alt="Capa do original MeteFlix Maré Alta">
+                        <div class="card-info">
+                            <h3 class="card-title">Maré Alta</h3>
+                            <p class="card-year">2026</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- mosaico de documentários -->
+        <section id="documentarios" class="catalog-section">
+            <h2 class="section-title">Documentários</h2>
+            <div class="video-grid">
+                <article class="video-card">
+                    <a href="#detalhe-doc-1" class="card-link">
+                        <img src="https://placehold.co/400x225/1f1f1f/ffffff?text=Laurissilva+Viva"
+                             alt="Capa do documentário Laurissilva Viva">
+                        <div class="card-info">
+                            <h3 class="card-title">Laurissilva Viva</h3>
+                            <p class="card-year">2025</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- pop ups de detalhes dos vídeos -->
+        <section id="detalhe-serie-1" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-1">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-1">Horizonte Zero</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2025 | <strong>Categoria:</strong> Séries</p>
+                <!-- avaliação com aria label -->
+                <div class="rating" role="img" aria-label="Avaliação: 4,5 de 5 estrelas">
+                    <!-- estrelas css com variável nota -->
+                    <span class="stars" style="--nota: 4.5;" aria-hidden="true"></span>
+                    <span class="rating-text">4,5 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Num futuro próximo, uma equipa de cientistas descobre um sinal misterioso vindo do fundo do Atlântico.
+                    Entre segredos de Estado e tempestades sem precedentes, a corrida pela verdade começa.
+                </p>
+                <a href="#series" class="btn-back">&larr; Fechar e voltar às Séries</a>
+            </div>
+        </section>
+
+        <section id="detalhe-serie-2" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-2">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-2">Código Vermelho</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2026 | <strong>Categoria:</strong> Séries</p>
+                <div class="rating" role="img" aria-label="Avaliação: 5 de 5 estrelas">
+                    <span class="stars" style="--nota: 5;" aria-hidden="true"></span>
+                    <span class="rating-text">5,0 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Um jovem programador encontra uma vulnerabilidade num sistema global de streaming e torna-se o alvo principal
+                    de uma rede internacional de cibersegurança.
+                </p>
+                <a href="#series" class="btn-back">&larr; Fechar e voltar às Séries</a>
+            </div>
+        </section>
+
+        <section id="detalhe-filme-1" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-3">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-3">A Última Onda</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2024 | <strong>Categoria:</strong> Filmes</p>
+                <div class="rating" role="img" aria-label="Avaliação: 4 de 5 estrelas">
+                    <span class="stars" style="--nota: 4;" aria-hidden="true"></span>
+                    <span class="rating-text">4,0 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Drama inspirador sobre dois amigos surfistas que enfrentam os seus maiores medos para conquistar a maior ondulação da década.
+                </p>
+                <a href="#filmes" class="btn-back">&larr; Fechar e voltar aos Filmes</a>
+            </div>
+        </section>
+
+        <section id="detalhe-filme-2" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-4">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-4">Noite no Funchal</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2026 | <strong>Categoria:</strong> Filmes</p>
+                <div class="rating" role="img" aria-label="Avaliação: 4,8 de 5 estrelas">
+                    <span class="stars" style="--nota: 4.8;" aria-hidden="true"></span>
+                    <span class="rating-text">4,8 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Comédia romântica ambientada nas luzes da baía do Funchal, onde três histórias improváveis se cruzam na véspera de Ano Novo.
+                </p>
+                <a href="#filmes" class="btn-back">&larr; Fechar e voltar aos Filmes</a>
+            </div>
+        </section>
+
+        <section id="detalhe-curta-1" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-5">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-5">Silêncio Breve</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2023 | <strong>Categoria:</strong> Curtas</p>
+                <div class="rating" role="img" aria-label="Avaliação: 3,5 de 5 estrelas">
+                    <span class="stars" style="--nota: 3.5;" aria-hidden="true"></span>
+                    <span class="rating-text">3,5 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Uma reflexão poética de 12 minutos sobre o silêncio urbano nas primeiras horas da manhã.
+                </p>
+                <a href="#curtas" class="btn-back">&larr; Fechar e voltar às Curtas</a>
+            </div>
+        </section>
+
+        <section id="detalhe-original-1" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-6">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-6">Maré Alta</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2026 | <strong>Categoria:</strong> Originais</p>
+                <div class="rating" role="img" aria-label="Avaliação: 4,7 de 5 estrelas">
+                    <span class="stars" style="--nota: 4.7;" aria-hidden="true"></span>
+                    <span class="rating-text">4,7 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Produção original MeteFlix que acompanha uma expedição científica isolada no meio do oceano.
+                </p>
+                <a href="#originais" class="btn-back">&larr; Fechar e voltar aos Originais</a>
+            </div>
+        </section>
+
+        <section id="detalhe-doc-1" class="detail-view" role="dialog" aria-labelledby="titulo-detalhe-7">
+            <div class="detail-card">
+                <h2 id="titulo-detalhe-7">Laurissilva Viva</h2>
+                <p class="detail-meta"><strong>Ano:</strong> 2025 | <strong>Categoria:</strong> Documentários</p>
+                <div class="rating" role="img" aria-label="Avaliação: 5 de 5 estrelas">
+                    <span class="stars" style="--nota: 5;" aria-hidden="true"></span>
+                    <span class="rating-text">5,0 / 5</span>
+                </div>
+                <p class="detail-synopsis">
+                    Um mergulho visual na biodiversidade única da floresta Laurissilva da Madeira, filmado ao longo de quatro estações.
+                </p>
+                <a href="#documentarios" class="btn-back">&larr; Fechar e voltar aos Documentários</a>
+            </div>
+        </section>
+
+        <!-- configurações -->
+        <section id="configuracoes" class="settings-section">
+            <h2 class="section-title">Configurações de Reprodução</h2>
+            <p class="settings-note">Preferências visuais do protótipo (não funcionais).</p>
+
+            <!-- fieldset e legend -->
+            <fieldset class="settings-group">
+                <legend>Preferências de Vídeo e Acessibilidade</legend>
+
+                    <!-- toggle legendas -->
+                    <div class="toggle-row">
+                        <input type="checkbox" id="opt-legendas" class="toggle-input" checked>
+                        <label for="opt-legendas" class="toggle-label">
+                            Legendas
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+
+                    <!-- toggle controlo de velocidade -->
+                    <div class="toggle-row">
+                        <input type="checkbox" id="opt-velocidade" class="toggle-input">
+                        <label for="opt-velocidade" class="toggle-label">
+                            Controlo de velocidade
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+
+                    <!-- toggle atalhos -->
+                    <div class="toggle-row">
+                        <input type="checkbox" id="opt-atalhos" class="toggle-input" checked>
+                        <label for="opt-atalhos" class="toggle-label">
+                            Atalhos
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+
+                    <!-- toggle comandos de voz -->
+                    <div class="toggle-row">
+                        <input type="checkbox" id="opt-voz" class="toggle-input">
+                        <label for="opt-voz" class="toggle-label">
+                            Comandos de voz
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+
+                    <!-- toggle resolução 2k 4k -->
+                    <div class="toggle-row">
+                        <input type="checkbox" id="opt-resolucao" class="toggle-input" checked>
+                        <label for="opt-resolucao" class="toggle-label">
+                            Resolução 2K / 4K
+                            <span class="toggle-switch" aria-hidden="true"></span>
+                        </label>
+                    </div>
+            </fieldset>
+        </section>
+    </main>
+
+    <!-- rodapé -->
+    <footer class="site-footer">
+        <p>&copy; 2026 MeteFlix — Meteflix and Chill. Projeto I de Design Hipermédia.</p>
+        <!-- voltar ao topo -->
+        <p><a href="#topo" class="back-to-top">Voltar ao topo &uarr;</a></p>
+    </footer>
+
+</body>
+</html>
