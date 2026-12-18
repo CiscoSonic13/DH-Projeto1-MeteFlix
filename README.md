@@ -44,4 +44,4 @@ Links
 
 Repositório GitHub, colocar aqui o link.
 
-Página publicada, colocar aqui o link.
+Página publicada, https://ciscosonic13.github.io/DH-Projeto1-MeteFlix/#inicio
